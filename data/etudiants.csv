@@ -1,0 +1,501 @@
+age,sexe,type_bac,moyenne_bac,logement,distance_km,transport,assiduite,moodle_connexions,moyenne_sem1,moyenne_sem2,redouble,reussite
+23,Femme,Techniques,12.94,Location,5,Voiture,43,62,10.32,6.41,0,0
+23,Femme,Sciences experimentales,11.57,Foyer,18,Marche,93,42,11.63,10.69,0,1
+24,Femme,Techniques,17.09,Famille,20,Voiture,55,85,16.06,6.7,0,1
+19,Homme,Informatique,14.6,Location,50,Voiture,64,66,13.82,10.74,0,1
+24,Homme,Lettres,9.76,Foyer,34,Voiture,94,35,12.7,12.55,0,1
+22,Femme,Sciences experimentales,10.73,Famille,41,Voiture,83,65,11.37,11.34,0,1
+23,Femme,Lettres,12.96,Foyer,7,Voiture,60,11,12.03,15.25,0,1
+21,Femme,Eco,9.87,Famille,38,Voiture,87,3,11.67,11.83,0,1
+25,Homme,Eco,13.49,Foyer,17,Bus,63,26,7.94,14.32,0,1
+20,Femme,Sciences experimentales,12.21,Foyer,14,Marche,67,37,9.16,8.05,0,0
+18,Homme,Lettres,16.06,Location,25,Marche,86,58,6.56,14.55,0,1
+25,Homme,Eco,17.8,Foyer,30,Bus,53,4,8.11,11.9,0,1
+18,Homme,Sciences experimentales,15.21,Foyer,31,Marche,47,104,12.48,10.73,0,1
+25,Femme,Sciences experimentales,13.02,Location,45,Voiture,90,0,7.58,7.1,0,0
+24,Homme,Eco,9.62,Location,1,Marche,43,29,8.2,16.04,0,1
+20,Femme,Lettres,13.43,Famille,5,Voiture,98,114,15.85,10.14,0,1
+25,Femme,Sciences experimentales,10.21,Foyer,45,Voiture,62,99,9.38,13.93,0,1
+21,Femme,Informatique,12.54,Foyer,8,Bus,99,69,7.41,16.84,0,1
+25,Homme,Sciences experimentales,11.39,Foyer,33,Bus,66,14,14.17,14.53,0,1
+18,Homme,Eco,11.39,Location,22,Marche,86,11,6.98,12.96,1,0
+18,Homme,Informatique,15.38,Famille,10,Marche,66,105,10.72,16.97,0,1
+20,Femme,Informatique,10.41,Famille,2,Bus,87,6,9.61,16.29,0,1
+18,Homme,Eco,15.01,Location,13,Voiture,99,49,8.89,13.07,0,1
+22,Homme,Techniques,15.75,Famille,12,Bus,40,80,15.97,13.63,0,1
+23,Homme,Informatique,16.34,Foyer,23,Voiture,65,49,8.72,17.84,0,1
+23,Homme,Techniques,9.09,Location,5,Marche,64,20,9.85,6.56,0,0
+25,Femme,Techniques,11.18,Location,3,Marche,85,113,13.61,12.0,0,1
+22,Femme,Informatique,11.84,Foyer,12,Voiture,79,80,11.82,14.3,0,1
+21,Homme,Informatique,11.3,Famille,39,Bus,84,67,15.4,7.53,0,1
+18,Homme,Techniques,13.22,Location,28,Marche,79,44,13.73,6.14,1,0
+18,Homme,Lettres,15.29,Foyer,28,Voiture,60,116,16.19,17.9,0,1
+18,Homme,Eco,10.11,Famille,15,Voiture,47,48,8.71,15.52,1,1
+22,Homme,Eco,17.98,Famille,37,Bus,50,64,9.62,8.23,0,0
+22,Homme,Techniques,15.5,Location,23,Bus,45,12,12.05,14.08,0,1
+25,Homme,Informatique,9.6,Foyer,22,Bus,90,113,11.28,11.2,0,1
+20,Femme,Lettres,9.15,Foyer,43,Voiture,58,74,15.65,16.6,0,1
+21,Femme,Eco,16.02,Location,47,Voiture,71,87,7.15,10.41,0,0
+23,Femme,Sciences experimentales,11.52,Famille,14,Marche,82,53,6.66,12.9,0,0
+25,Homme,Techniques,14.93,Famille,32,Marche,81,48,9.53,12.85,0,1
+20,Homme,Techniques,11.11,Location,18,Voiture,61,109,14.45,15.16,0,1
+25,Homme,Sciences experimentales,13.14,Foyer,49,Marche,55,57,8.58,15.64,0,1
+25,Homme,Lettres,15.3,Location,25,Voiture,80,104,8.62,14.84,0,1
+22,Femme,Informatique,9.86,Famille,45,Marche,99,40,13.85,13.33,0,1
+24,Homme,Sciences experimentales,10.29,Famille,29,Bus,90,98,8.47,10.68,0,0
+20,Homme,Informatique,10.77,Famille,24,Bus,95,100,11.82,14.85,0,1
+24,Femme,Sciences experimentales,9.7,Foyer,29,Bus,40,57,9.62,11.37,0,1
+20,Homme,Informatique,15.09,Foyer,0,Voiture,86,57,9.22,14.37,0,1
+21,Homme,Eco,10.4,Location,36,Bus,54,8,12.44,12.19,0,1
+23,Homme,Lettres,14.52,Famille,4,Marche,99,118,17.7,16.33,0,1
+20,Homme,Techniques,9.96,Location,10,Bus,86,42,12.18,8.81,0,1
+18,Homme,Sciences experimentales,17.94,Location,46,Marche,54,118,7.54,15.89,0,1
+19,Homme,Lettres,11.95,Location,28,Bus,47,68,15.73,11.76,0,1
+21,Homme,Techniques,17.6,Foyer,2,Marche,64,100,11.36,12.35,0,1
+21,Femme,Eco,9.07,Location,49,Bus,96,109,13.94,12.09,0,1
+19,Homme,Techniques,12.23,Foyer,46,Marche,62,25,15.98,16.43,0,1
+18,Homme,Informatique,15.48,Famille,24,Marche,41,30,9.24,15.33,0,1
+25,Femme,Informatique,17.47,Famille,35,Marche,50,50,9.41,16.49,0,1
+22,Femme,Eco,13.36,Famille,39,Voiture,89,100,9.22,17.17,0,1
+24,Femme,Techniques,13.31,Famille,35,Bus,42,23,12.38,17.19,0,1
+19,Femme,Sciences experimentales,11.88,Location,21,Voiture,57,62,13.38,8.54,0,1
+23,Femme,Eco,16.14,Famille,13,Voiture,54,85,11.04,15.05,0,1
+21,Homme,Eco,11.17,Foyer,36,Bus,46,9,15.86,16.84,0,1
+24,Homme,Lettres,10.86,Famille,26,Bus,98,69,9.7,10.5,0,1
+18,Homme,Lettres,11.27,Location,24,Marche,40,112,11.95,17.15,0,1
+22,Femme,Sciences experimentales,11.61,Famille,43,Bus,73,57,16.25,15.17,0,1
+19,Femme,Lettres,10.2,Location,15,Voiture,95,33,13.34,9.83,1,1
+22,Homme,Techniques,16.56,Foyer,40,Voiture,54,28,10.51,16.85,0,1
+23,Femme,Sciences experimentales,14.44,Foyer,37,Marche,58,19,10.0,7.54,1,0
+25,Femme,Informatique,12.64,Location,21,Bus,75,4,8.47,16.34,0,1
+20,Femme,Eco,16.14,Famille,15,Voiture,75,45,9.0,12.92,0,1
+19,Homme,Techniques,11.64,Location,48,Bus,92,43,14.39,17.92,0,1
+25,Homme,Informatique,11.96,Location,15,Voiture,86,67,7.32,6.39,0,0
+25,Femme,Lettres,12.34,Location,29,Marche,68,11,6.53,15.88,0,1
+23,Homme,Informatique,13.51,Famille,22,Voiture,50,104,7.0,9.36,0,0
+23,Femme,Lettres,13.53,Location,37,Marche,59,11,16.25,15.06,0,1
+23,Femme,Eco,9.61,Location,48,Bus,61,105,16.7,11.11,0,1
+20,Femme,Informatique,15.89,Foyer,37,Voiture,56,69,16.95,10.11,0,1
+22,Femme,Lettres,17.69,Location,44,Voiture,53,104,6.36,15.05,0,1
+18,Femme,Techniques,14.1,Foyer,25,Marche,59,35,12.4,15.23,0,1
+20,Homme,Techniques,13.78,Foyer,6,Voiture,67,48,10.5,9.68,0,1
+20,Homme,Lettres,14.89,Location,17,Marche,80,84,10.01,10.47,0,1
+21,Femme,Informatique,16.89,Famille,38,Bus,58,73,11.02,16.98,0,1
+20,Homme,Informatique,16.45,Foyer,10,Voiture,68,38,15.87,17.22,0,1
+23,Femme,Sciences experimentales,13.52,Location,7,Voiture,54,44,12.2,13.63,0,1
+20,Femme,Lettres,13.24,Famille,42,Marche,97,32,15.44,17.42,1,1
+24,Femme,Informatique,10.42,Famille,11,Bus,100,3,15.83,14.08,0,1
+21,Femme,Eco,15.24,Famille,25,Marche,88,87,14.28,6.19,0,1
+20,Femme,Techniques,16.61,Famille,25,Bus,54,10,14.85,6.14,0,1
+22,Homme,Sciences experimentales,11.47,Foyer,7,Voiture,50,20,12.45,13.97,0,1
+20,Femme,Techniques,13.13,Location,35,Marche,91,72,10.43,11.18,0,1
+23,Homme,Eco,17.2,Famille,13,Bus,71,7,8.04,16.64,0,1
+24,Femme,Lettres,13.96,Foyer,8,Marche,71,63,9.07,12.56,0,1
+19,Femme,Techniques,13.42,Famille,27,Voiture,49,36,14.75,8.35,0,1
+21,Homme,Lettres,12.07,Famille,20,Marche,70,52,11.56,17.53,0,1
+25,Homme,Lettres,15.14,Famille,4,Marche,88,41,14.34,12.18,0,1
+21,Homme,Techniques,11.06,Foyer,29,Marche,79,52,8.26,10.98,0,0
+19,Homme,Lettres,15.12,Famille,6,Bus,54,13,9.85,14.61,0,1
+23,Femme,Lettres,12.77,Location,0,Bus,94,41,18.0,8.48,0,1
+23,Homme,Techniques,11.64,Famille,47,Marche,67,51,16.87,6.95,1,1
+20,Homme,Lettres,11.99,Location,9,Marche,77,106,11.26,17.18,0,1
+21,Femme,Techniques,9.65,Foyer,15,Bus,75,85,7.7,17.39,0,1
+20,Femme,Lettres,17.72,Location,43,Marche,73,82,13.72,15.08,0,1
+25,Femme,Techniques,14.23,Location,34,Voiture,98,94,13.13,6.48,0,0
+19,Homme,Informatique,12.97,Location,24,Marche,61,93,6.31,17.37,0,1
+24,Femme,Informatique,16.61,Famille,31,Marche,52,63,17.23,16.36,0,1
+24,Femme,Techniques,10.59,Location,34,Marche,94,47,16.65,11.82,0,1
+24,Homme,Informatique,10.85,Famille,40,Marche,52,77,7.14,17.45,0,1
+18,Femme,Lettres,9.42,Foyer,12,Marche,41,33,10.8,15.59,0,1
+23,Femme,Informatique,12.29,Famille,5,Bus,100,119,8.93,15.07,1,1
+18,Homme,Lettres,14.73,Foyer,18,Bus,56,13,11.23,8.03,0,0
+24,Femme,Informatique,10.35,Location,41,Marche,98,50,10.65,14.13,0,1
+20,Femme,Informatique,16.63,Location,20,Bus,87,78,15.43,10.65,0,1
+22,Homme,Eco,11.48,Famille,14,Marche,69,50,12.18,17.06,0,1
+18,Femme,Eco,17.71,Foyer,36,Marche,84,1,15.79,6.36,0,1
+19,Femme,Informatique,14.66,Famille,0,Bus,48,118,7.18,12.1,0,0
+25,Femme,Sciences experimentales,13.99,Famille,36,Marche,56,61,8.51,8.85,0,0
+18,Femme,Lettres,13.82,Location,38,Voiture,87,101,16.31,17.23,0,1
+21,Homme,Lettres,16.41,Location,7,Voiture,90,30,12.82,13.64,0,1
+20,Homme,Sciences experimentales,16.66,Famille,17,Bus,90,70,14.25,14.31,0,1
+22,Femme,Lettres,9.71,Famille,40,Voiture,42,24,16.44,15.21,0,1
+20,Femme,Lettres,11.08,Foyer,50,Voiture,86,97,8.06,17.32,0,1
+25,Homme,Eco,12.83,Foyer,19,Voiture,82,48,14.61,9.03,0,1
+21,Homme,Informatique,9.89,Location,10,Bus,76,83,7.04,7.3,1,0
+20,Homme,Eco,9.44,Famille,41,Voiture,89,78,17.62,12.14,0,1
+18,Femme,Techniques,11.77,Foyer,20,Bus,73,53,12.62,16.68,0,1
+20,Femme,Eco,11.64,Foyer,6,Marche,84,43,16.79,13.43,0,1
+19,Femme,Sciences experimentales,9.53,Foyer,11,Voiture,57,109,17.57,7.53,0,1
+24,Femme,Lettres,9.34,Foyer,19,Bus,44,32,15.55,11.74,0,1
+19,Homme,Eco,17.71,Famille,39,Voiture,78,110,7.84,11.54,0,0
+23,Homme,Sciences experimentales,17.94,Foyer,42,Marche,68,33,14.71,13.61,0,1
+20,Homme,Sciences experimentales,10.38,Foyer,44,Marche,42,93,7.41,8.18,0,0
+23,Homme,Sciences experimentales,10.67,Foyer,28,Voiture,70,117,7.79,8.55,1,0
+20,Homme,Informatique,13.96,Foyer,35,Marche,88,79,6.31,10.9,0,0
+23,Femme,Sciences experimentales,12.46,Famille,42,Bus,78,14,8.05,12.25,0,1
+19,Femme,Eco,13.76,Location,24,Voiture,56,34,8.1,11.0,0,0
+19,Homme,Eco,14.35,Location,31,Marche,95,77,10.18,11.64,0,1
+22,Femme,Techniques,9.19,Location,38,Marche,43,82,6.36,7.49,0,0
+22,Homme,Eco,12.91,Famille,11,Bus,69,16,10.45,8.63,0,0
+25,Femme,Techniques,16.75,Location,41,Marche,85,82,13.23,6.77,0,1
+20,Homme,Techniques,15.58,Famille,7,Voiture,84,13,12.32,7.89,0,1
+21,Homme,Lettres,12.19,Location,45,Voiture,69,22,14.2,12.4,1,1
+22,Homme,Techniques,10.6,Foyer,33,Marche,41,19,9.55,14.35,0,1
+21,Femme,Lettres,9.69,Foyer,40,Bus,45,17,12.76,15.74,0,1
+21,Homme,Informatique,15.95,Foyer,15,Marche,62,43,11.93,7.08,0,0
+25,Homme,Techniques,9.55,Famille,29,Voiture,83,62,17.82,9.25,0,1
+20,Femme,Informatique,16.32,Foyer,25,Marche,72,22,17.42,15.34,0,1
+25,Femme,Sciences experimentales,16.64,Foyer,23,Marche,91,8,16.2,8.04,0,1
+18,Homme,Lettres,12.84,Location,11,Voiture,85,55,10.01,10.31,0,1
+18,Homme,Sciences experimentales,11.01,Foyer,29,Bus,54,74,15.01,13.29,0,1
+22,Femme,Sciences experimentales,11.96,Famille,18,Bus,85,104,9.28,9.72,0,0
+20,Homme,Techniques,15.14,Location,25,Marche,60,21,14.49,15.42,0,1
+23,Femme,Techniques,11.97,Foyer,39,Voiture,84,57,6.79,14.1,0,1
+21,Homme,Lettres,12.05,Famille,5,Voiture,95,54,13.1,6.93,0,1
+21,Homme,Techniques,11.34,Foyer,17,Voiture,93,119,17.13,10.28,0,1
+23,Homme,Informatique,11.95,Foyer,36,Voiture,49,3,17.35,12.26,0,1
+25,Homme,Lettres,10.87,Famille,15,Bus,81,8,7.43,12.24,0,0
+23,Femme,Techniques,10.61,Foyer,34,Bus,75,110,11.74,8.89,0,1
+20,Homme,Sciences experimentales,12.15,Famille,36,Marche,90,31,11.15,14.96,0,1
+23,Homme,Eco,10.95,Foyer,46,Bus,63,3,17.65,8.83,0,1
+23,Homme,Techniques,12.76,Location,11,Voiture,100,42,11.64,9.59,0,1
+23,Femme,Eco,16.99,Location,19,Marche,59,54,8.48,17.06,0,1
+22,Homme,Informatique,13.2,Foyer,7,Bus,59,81,6.15,7.55,0,0
+21,Femme,Informatique,10.48,Location,38,Voiture,84,81,12.92,7.59,0,1
+19,Homme,Lettres,15.82,Foyer,30,Voiture,64,99,8.87,17.43,0,1
+25,Femme,Informatique,16.47,Foyer,5,Bus,68,42,6.63,14.77,0,1
+20,Femme,Informatique,11.03,Location,21,Marche,78,22,17.2,8.28,1,1
+20,Femme,Informatique,13.21,Famille,26,Voiture,96,76,6.04,9.42,0,0
+23,Homme,Informatique,9.59,Location,27,Voiture,45,82,13.78,7.59,0,1
+24,Homme,Techniques,10.84,Location,39,Voiture,89,59,10.73,6.85,0,0
+20,Femme,Lettres,11.74,Famille,40,Voiture,53,10,9.87,16.11,0,1
+23,Femme,Eco,12.58,Famille,32,Marche,68,56,10.01,15.41,0,1
+20,Femme,Informatique,9.82,Foyer,6,Marche,61,8,10.87,16.3,1,1
+19,Homme,Eco,12.11,Famille,22,Bus,77,27,13.92,10.61,0,1
+19,Femme,Techniques,17.98,Famille,32,Marche,50,62,16.93,10.19,0,1
+24,Femme,Eco,13.72,Location,27,Bus,41,102,10.76,10.85,0,1
+25,Homme,Techniques,12.91,Foyer,21,Marche,63,57,16.81,8.43,0,1
+22,Femme,Eco,10.33,Famille,17,Bus,63,43,11.62,9.21,0,1
+18,Homme,Sciences experimentales,13.45,Location,40,Marche,50,33,14.62,13.51,0,1
+20,Homme,Informatique,10.0,Foyer,23,Voiture,95,100,17.17,16.19,0,1
+22,Homme,Informatique,17.53,Famille,28,Bus,75,12,15.03,12.03,0,1
+23,Homme,Informatique,10.85,Foyer,14,Bus,98,94,12.13,17.98,0,1
+20,Homme,Sciences experimentales,9.24,Famille,23,Voiture,62,94,15.32,14.66,1,1
+20,Homme,Techniques,13.63,Famille,11,Bus,92,96,13.19,16.49,0,1
+20,Homme,Lettres,12.07,Location,45,Marche,90,4,9.54,11.38,0,1
+19,Femme,Informatique,9.48,Famille,23,Voiture,55,17,10.81,13.0,0,1
+23,Femme,Sciences experimentales,15.95,Famille,27,Marche,98,103,11.34,17.6,0,1
+18,Femme,Lettres,13.21,Foyer,25,Voiture,70,90,10.44,16.91,0,1
+21,Homme,Lettres,10.12,Location,20,Voiture,40,91,6.5,10.72,0,0
+22,Femme,Techniques,13.86,Foyer,32,Voiture,44,53,6.18,7.57,0,0
+19,Femme,Sciences experimentales,12.05,Location,43,Marche,63,49,14.86,10.22,0,1
+25,Homme,Eco,11.55,Location,44,Marche,69,0,17.86,10.85,0,1
+19,Femme,Sciences experimentales,9.88,Foyer,14,Marche,72,45,11.29,11.54,0,1
+20,Homme,Sciences experimentales,11.08,Famille,7,Voiture,42,3,12.08,17.08,0,1
+19,Homme,Techniques,15.57,Famille,31,Bus,82,30,13.8,11.94,0,1
+21,Femme,Eco,15.24,Foyer,27,Marche,46,101,7.84,16.05,0,1
+24,Femme,Informatique,13.22,Famille,41,Voiture,99,4,17.03,16.86,1,1
+19,Femme,Eco,13.39,Famille,47,Marche,97,119,7.63,15.09,0,1
+20,Homme,Techniques,14.43,Famille,49,Voiture,75,5,6.13,9.61,0,0
+20,Femme,Lettres,9.72,Famille,32,Marche,66,25,16.06,8.06,0,1
+21,Femme,Informatique,15.4,Location,29,Voiture,48,72,10.17,10.03,0,1
+19,Homme,Sciences experimentales,16.82,Foyer,30,Voiture,90,71,6.97,13.19,0,1
+25,Femme,Sciences experimentales,10.77,Foyer,45,Marche,90,14,14.23,12.99,0,1
+22,Femme,Eco,12.71,Famille,25,Bus,49,73,11.93,16.25,0,1
+19,Femme,Informatique,10.74,Location,45,Bus,71,48,14.38,6.2,0,1
+23,Homme,Techniques,10.32,Famille,31,Voiture,54,64,17.92,8.28,0,1
+20,Homme,Sciences experimentales,16.19,Famille,18,Bus,86,2,12.64,16.24,0,1
+21,Homme,Eco,16.28,Location,47,Marche,45,34,16.37,9.61,0,1
+20,Homme,Lettres,13.39,Location,2,Bus,61,95,14.38,14.9,1,1
+25,Homme,Eco,11.25,Location,39,Bus,73,59,8.7,10.25,0,0
+19,Femme,Techniques,16.76,Foyer,23,Bus,54,86,12.49,15.22,0,1
+25,Homme,Informatique,15.57,Famille,31,Bus,74,55,14.51,10.81,0,1
+21,Femme,Sciences experimentales,14.75,Famille,28,Bus,47,43,6.5,14.36,0,1
+20,Homme,Lettres,13.32,Famille,1,Bus,65,110,6.87,17.88,0,1
+25,Femme,Techniques,15.32,Location,22,Marche,85,55,15.51,6.59,0,1
+24,Homme,Sciences experimentales,14.92,Famille,45,Marche,66,18,13.75,12.36,0,1
+20,Homme,Sciences experimentales,16.03,Foyer,6,Marche,59,85,14.55,17.06,0,1
+24,Homme,Sciences experimentales,14.12,Location,23,Voiture,73,87,16.72,6.33,0,1
+19,Femme,Techniques,10.29,Famille,46,Marche,64,101,16.4,11.15,0,1
+20,Femme,Informatique,10.81,Famille,49,Marche,48,73,13.04,16.21,0,1
+25,Homme,Eco,11.35,Location,33,Voiture,72,116,13.88,7.81,0,1
+25,Homme,Sciences experimentales,15.92,Location,50,Bus,51,79,10.98,16.4,0,1
+25,Homme,Lettres,10.3,Foyer,26,Marche,88,29,9.84,10.34,0,1
+22,Homme,Techniques,9.98,Foyer,36,Bus,72,83,7.49,13.0,0,1
+24,Femme,Sciences experimentales,17.31,Location,49,Voiture,93,79,9.78,8.74,0,0
+22,Homme,Sciences experimentales,15.06,Location,39,Voiture,85,63,15.69,14.82,0,1
+22,Homme,Eco,9.73,Famille,44,Bus,83,27,11.08,14.52,0,1
+18,Femme,Lettres,11.24,Foyer,11,Bus,54,56,10.81,15.21,0,1
+18,Homme,Sciences experimentales,13.55,Famille,4,Marche,57,55,8.02,13.22,0,1
+22,Femme,Sciences experimentales,16.54,Famille,25,Bus,67,99,17.51,14.2,0,1
+25,Femme,Informatique,16.0,Famille,16,Voiture,52,35,12.92,16.04,0,1
+23,Homme,Eco,13.56,Famille,43,Marche,72,57,17.89,7.86,0,1
+22,Femme,Lettres,9.04,Foyer,48,Bus,58,4,17.1,14.19,0,1
+19,Homme,Eco,16.13,Famille,34,Marche,56,25,13.57,8.5,0,1
+22,Homme,Eco,10.66,Location,37,Marche,44,19,9.45,13.83,0,1
+22,Homme,Informatique,12.31,Famille,11,Voiture,87,112,15.67,13.31,0,1
+21,Homme,Techniques,12.12,Famille,33,Bus,51,17,7.54,14.79,0,1
+24,Femme,Lettres,17.04,Famille,36,Voiture,69,50,14.14,9.61,1,1
+19,Homme,Eco,10.5,Famille,50,Bus,93,108,15.21,17.22,0,1
+25,Homme,Techniques,16.86,Foyer,34,Marche,46,18,9.42,16.98,0,1
+22,Femme,Sciences experimentales,16.6,Location,42,Bus,75,95,13.2,12.56,0,1
+25,Homme,Informatique,9.41,Foyer,26,Marche,77,93,6.7,9.41,0,0
+21,Homme,Lettres,13.33,Foyer,5,Bus,45,2,15.17,17.45,0,1
+21,Homme,Lettres,16.23,Famille,17,Marche,41,55,12.97,6.82,0,0
+22,Homme,Informatique,13.49,Foyer,10,Bus,91,44,10.75,9.49,0,1
+22,Homme,Sciences experimentales,13.51,Famille,23,Voiture,53,57,10.96,8.09,0,0
+18,Femme,Techniques,13.74,Famille,23,Bus,55,102,9.76,11.97,0,1
+22,Homme,Lettres,17.24,Location,34,Bus,88,48,10.65,16.38,0,1
+20,Homme,Techniques,9.85,Location,4,Bus,73,109,13.84,14.88,0,1
+19,Homme,Eco,11.69,Foyer,30,Bus,87,28,14.99,9.95,0,1
+19,Femme,Techniques,15.49,Foyer,28,Marche,61,109,14.34,15.28,0,1
+23,Homme,Eco,11.64,Foyer,27,Bus,91,105,15.29,14.92,0,1
+18,Femme,Lettres,14.88,Foyer,23,Bus,85,82,6.52,13.06,0,0
+23,Femme,Techniques,15.88,Famille,13,Voiture,94,2,14.12,16.02,0,1
+20,Homme,Lettres,9.08,Location,26,Voiture,44,72,9.48,13.99,0,1
+24,Femme,Eco,15.46,Foyer,5,Voiture,95,18,12.34,17.13,0,1
+20,Femme,Lettres,15.46,Location,27,Voiture,48,83,8.42,15.86,0,1
+21,Homme,Lettres,13.16,Location,48,Bus,60,101,17.21,12.04,0,1
+25,Femme,Eco,17.22,Famille,34,Voiture,48,86,15.32,11.04,0,1
+18,Femme,Eco,14.49,Famille,30,Bus,90,84,17.64,15.9,0,1
+20,Femme,Eco,10.79,Foyer,49,Marche,59,65,13.34,9.68,0,1
+22,Femme,Lettres,12.99,Foyer,39,Voiture,99,28,12.43,13.53,0,1
+24,Femme,Lettres,17.8,Famille,15,Voiture,98,69,10.67,10.32,0,1
+25,Femme,Lettres,10.02,Famille,0,Voiture,64,110,12.99,15.77,1,1
+22,Homme,Techniques,17.72,Foyer,46,Voiture,87,77,17.73,16.81,0,1
+21,Femme,Lettres,15.84,Location,28,Bus,98,102,11.73,13.01,0,1
+23,Femme,Lettres,14.8,Famille,36,Voiture,61,119,7.07,6.29,0,0
+18,Homme,Sciences experimentales,16.64,Foyer,50,Marche,94,34,15.77,8.22,0,1
+21,Femme,Techniques,14.76,Famille,26,Marche,81,116,11.18,14.71,0,1
+18,Femme,Sciences experimentales,12.13,Foyer,12,Marche,40,75,12.3,12.1,0,1
+23,Homme,Lettres,15.83,Foyer,11,Bus,44,7,6.73,6.84,0,0
+20,Femme,Lettres,9.44,Foyer,21,Bus,72,69,8.32,6.11,0,0
+25,Homme,Eco,11.54,Foyer,28,Marche,75,104,7.79,16.04,0,1
+20,Femme,Techniques,10.59,Location,43,Marche,58,24,17.33,6.82,0,1
+21,Femme,Lettres,16.62,Location,16,Voiture,41,110,8.13,9.4,0,0
+20,Femme,Informatique,16.41,Foyer,7,Bus,97,109,14.35,17.31,0,1
+25,Femme,Eco,10.25,Location,24,Marche,62,2,7.17,15.65,0,1
+23,Femme,Eco,14.56,Famille,6,Voiture,86,106,15.3,14.47,0,1
+19,Femme,Informatique,15.14,Location,35,Voiture,61,110,15.15,13.46,0,1
+21,Femme,Eco,9.22,Location,35,Voiture,60,81,9.12,15.51,0,1
+23,Femme,Eco,11.9,Location,26,Voiture,80,47,15.08,9.97,0,1
+24,Femme,Informatique,10.37,Location,4,Bus,88,82,10.59,6.88,0,0
+22,Femme,Informatique,9.98,Location,23,Bus,64,85,15.04,7.08,0,1
+22,Homme,Sciences experimentales,17.68,Famille,5,Voiture,72,78,8.18,10.07,0,0
+24,Homme,Techniques,13.88,Foyer,18,Marche,41,46,10.0,14.82,0,1
+23,Homme,Eco,13.5,Famille,39,Bus,66,42,11.36,16.52,0,1
+19,Homme,Lettres,16.57,Location,46,Bus,90,107,17.99,9.53,0,1
+18,Femme,Sciences experimentales,13.09,Location,2,Voiture,84,19,6.51,8.15,0,0
+23,Femme,Techniques,16.75,Foyer,50,Marche,94,42,17.17,10.38,0,1
+22,Femme,Eco,15.12,Foyer,17,Voiture,79,87,12.86,6.58,1,0
+23,Femme,Informatique,10.86,Foyer,38,Voiture,99,64,8.98,10.77,0,0
+18,Femme,Eco,11.99,Famille,50,Voiture,51,113,9.11,17.3,0,1
+23,Homme,Sciences experimentales,11.71,Foyer,2,Bus,85,45,16.4,14.05,0,1
+19,Homme,Eco,12.6,Location,9,Voiture,42,68,7.17,6.49,0,0
+21,Femme,Sciences experimentales,9.34,Foyer,46,Voiture,40,90,17.12,17.52,0,1
+23,Femme,Eco,12.17,Foyer,46,Bus,90,9,9.35,7.95,0,0
+20,Homme,Techniques,11.25,Location,30,Bus,71,57,10.51,10.18,0,1
+20,Homme,Sciences experimentales,11.26,Location,35,Bus,93,62,16.15,12.49,0,1
+23,Femme,Informatique,11.74,Foyer,42,Marche,60,19,9.52,10.4,0,0
+24,Femme,Eco,16.2,Famille,26,Voiture,96,110,8.28,8.57,0,0
+21,Femme,Lettres,10.07,Location,13,Marche,44,40,11.24,11.66,0,1
+24,Homme,Sciences experimentales,13.45,Foyer,41,Bus,62,104,11.78,12.44,0,1
+21,Femme,Techniques,12.12,Famille,28,Marche,77,113,13.29,17.4,0,1
+18,Femme,Lettres,10.44,Foyer,34,Bus,59,55,11.92,10.94,0,1
+21,Femme,Sciences experimentales,17.24,Foyer,13,Bus,47,109,7.22,11.09,0,0
+25,Homme,Informatique,11.64,Famille,50,Voiture,97,17,8.64,15.3,1,1
+24,Femme,Lettres,15.26,Foyer,6,Marche,86,49,15.57,8.79,0,1
+18,Homme,Techniques,15.19,Foyer,13,Bus,56,81,17.76,12.35,0,1
+24,Homme,Sciences experimentales,13.89,Location,17,Bus,99,35,11.08,10.2,0,1
+24,Homme,Sciences experimentales,16.1,Famille,50,Marche,56,7,10.16,12.46,0,1
+19,Homme,Lettres,13.71,Location,7,Voiture,86,73,8.39,13.37,0,1
+20,Femme,Techniques,9.93,Famille,15,Bus,85,41,17.49,16.37,0,1
+19,Femme,Techniques,14.89,Location,20,Marche,65,15,16.88,8.04,0,1
+21,Femme,Informatique,14.24,Location,0,Voiture,95,74,7.51,16.49,0,1
+22,Femme,Techniques,13.12,Location,5,Bus,44,104,15.67,15.25,1,1
+21,Femme,Eco,11.39,Famille,7,Marche,50,15,11.49,13.16,0,1
+22,Femme,Sciences experimentales,11.37,Foyer,30,Bus,78,51,17.5,12.8,0,1
+25,Femme,Techniques,14.11,Foyer,28,Marche,95,84,15.15,11.99,0,1
+19,Femme,Sciences experimentales,14.58,Foyer,9,Bus,46,16,12.68,17.92,1,1
+20,Femme,Sciences experimentales,14.1,Famille,37,Bus,96,77,17.1,16.38,0,1
+25,Homme,Lettres,12.86,Foyer,36,Voiture,81,26,16.46,10.36,0,1
+24,Femme,Techniques,15.88,Location,11,Marche,81,61,11.79,10.66,1,1
+18,Homme,Lettres,16.97,Famille,38,Bus,45,2,6.26,6.64,0,0
+23,Femme,Eco,11.23,Location,25,Marche,92,76,15.39,9.69,0,1
+24,Femme,Techniques,17.8,Foyer,46,Bus,42,104,15.49,15.26,0,1
+22,Femme,Informatique,17.8,Location,30,Voiture,58,68,6.68,17.7,0,1
+23,Femme,Techniques,9.57,Foyer,15,Bus,78,5,10.72,11.66,0,1
+23,Femme,Techniques,14.62,Famille,47,Voiture,41,12,13.79,11.67,0,1
+21,Homme,Lettres,9.41,Location,35,Bus,46,119,17.58,17.97,0,1
+23,Femme,Techniques,9.22,Location,35,Bus,44,72,8.89,7.68,0,0
+18,Femme,Lettres,10.7,Location,34,Voiture,94,53,10.38,6.31,0,0
+20,Femme,Eco,16.41,Location,17,Bus,81,17,15.58,12.7,0,1
+22,Homme,Techniques,10.13,Foyer,15,Bus,81,70,11.33,9.6,0,1
+22,Femme,Lettres,13.55,Foyer,18,Voiture,59,94,13.62,13.06,0,1
+22,Femme,Informatique,16.14,Famille,45,Marche,83,107,6.98,16.83,0,1
+20,Homme,Lettres,17.84,Famille,23,Marche,52,36,9.4,13.83,0,1
+25,Homme,Eco,13.39,Location,27,Voiture,58,15,8.24,16.19,0,1
+21,Homme,Eco,9.61,Location,1,Voiture,80,73,7.3,7.82,0,0
+19,Homme,Lettres,12.72,Location,13,Voiture,96,87,16.19,15.27,0,1
+18,Homme,Eco,16.18,Famille,29,Bus,93,109,10.12,9.81,0,0
+20,Femme,Techniques,15.26,Foyer,40,Bus,58,105,15.17,17.42,0,1
+22,Homme,Sciences experimentales,14.25,Foyer,17,Bus,78,110,11.36,15.95,0,1
+25,Femme,Eco,11.26,Location,35,Bus,63,88,17.09,12.72,0,1
+20,Femme,Techniques,12.38,Famille,11,Bus,99,13,16.01,7.86,0,1
+25,Femme,Eco,17.74,Foyer,29,Voiture,79,71,6.62,6.24,0,0
+19,Femme,Informatique,14.57,Foyer,35,Bus,63,47,13.13,15.03,0,1
+23,Femme,Sciences experimentales,9.75,Famille,46,Voiture,47,40,17.22,11.8,0,1
+21,Homme,Techniques,11.52,Foyer,22,Voiture,86,55,17.66,14.09,0,1
+22,Homme,Techniques,17.85,Foyer,39,Voiture,94,64,9.61,16.75,0,1
+20,Homme,Eco,16.4,Location,23,Marche,51,83,17.22,10.25,0,1
+19,Homme,Lettres,9.23,Foyer,17,Bus,95,1,15.37,13.47,0,1
+23,Homme,Sciences experimentales,9.16,Location,41,Voiture,63,32,15.19,14.49,1,1
+22,Homme,Eco,11.66,Famille,27,Marche,45,119,9.07,12.11,0,1
+18,Homme,Sciences experimentales,13.66,Foyer,20,Voiture,80,20,7.3,6.58,0,0
+23,Homme,Eco,9.99,Famille,22,Marche,68,108,16.85,13.11,0,1
+24,Femme,Techniques,11.59,Foyer,34,Marche,81,62,14.58,14.87,0,1
+21,Homme,Eco,16.57,Famille,18,Bus,61,84,16.46,11.57,0,1
+25,Femme,Eco,9.33,Foyer,10,Bus,49,17,13.7,14.51,0,1
+23,Femme,Techniques,11.84,Foyer,38,Voiture,79,63,13.49,13.11,0,1
+25,Femme,Techniques,17.05,Foyer,9,Voiture,50,63,6.08,17.61,0,1
+21,Homme,Lettres,13.92,Foyer,5,Marche,92,73,14.09,15.89,0,1
+23,Femme,Informatique,11.31,Foyer,2,Voiture,100,36,9.78,7.57,0,0
+23,Homme,Sciences experimentales,9.18,Location,37,Voiture,59,79,7.21,6.69,0,0
+19,Homme,Eco,13.68,Location,28,Marche,45,94,12.98,17.85,1,1
+22,Homme,Sciences experimentales,15.62,Famille,47,Bus,42,88,15.73,10.21,0,1
+25,Homme,Techniques,16.85,Famille,20,Bus,73,27,16.09,9.89,0,1
+25,Femme,Techniques,17.14,Famille,43,Marche,85,109,11.41,12.66,0,1
+22,Homme,Techniques,14.5,Famille,46,Bus,90,22,8.74,8.47,0,0
+24,Femme,Informatique,13.77,Foyer,23,Marche,69,80,7.95,12.95,0,1
+19,Homme,Techniques,16.73,Location,32,Marche,90,29,14.39,12.46,0,1
+22,Homme,Lettres,16.07,Foyer,33,Marche,90,9,14.09,17.28,0,1
+25,Femme,Informatique,14.46,Foyer,17,Bus,84,72,10.31,14.55,0,1
+21,Homme,Eco,14.5,Location,0,Marche,52,53,9.95,16.93,0,1
+23,Femme,Eco,12.45,Famille,49,Bus,63,82,6.91,13.96,0,1
+22,Femme,Lettres,13.84,Location,14,Marche,76,37,17.24,12.36,0,1
+23,Homme,Informatique,12.95,Famille,37,Marche,68,5,10.73,11.3,0,1
+20,Homme,Informatique,12.86,Foyer,3,Voiture,58,0,13.43,9.66,0,1
+21,Homme,Lettres,10.3,Location,20,Marche,99,24,6.03,10.07,0,0
+23,Femme,Eco,15.29,Location,12,Marche,94,112,16.59,6.03,0,1
+18,Homme,Lettres,12.16,Location,27,Voiture,62,88,14.76,10.2,0,1
+23,Femme,Lettres,13.72,Famille,16,Marche,82,112,11.93,17.58,0,1
+19,Femme,Techniques,10.83,Foyer,33,Bus,69,20,13.44,9.99,0,1
+20,Femme,Eco,9.2,Location,50,Voiture,49,23,17.18,11.42,0,1
+25,Homme,Informatique,14.67,Foyer,33,Marche,79,11,12.73,17.42,0,1
+23,Femme,Techniques,11.98,Location,41,Voiture,75,79,13.51,17.26,0,1
+23,Homme,Sciences experimentales,10.73,Famille,22,Marche,61,47,13.47,13.46,0,1
+19,Femme,Lettres,12.05,Foyer,3,Bus,51,105,16.88,9.07,0,1
+23,Homme,Techniques,13.35,Location,11,Bus,45,110,16.67,16.99,0,1
+22,Femme,Sciences experimentales,14.97,Location,3,Bus,84,12,13.9,16.78,0,1
+18,Homme,Eco,12.26,Foyer,42,Voiture,63,61,11.54,16.35,0,1
+20,Femme,Informatique,9.84,Famille,21,Voiture,74,30,16.93,15.51,0,1
+23,Homme,Sciences experimentales,16.02,Location,1,Voiture,91,109,12.0,15.94,0,1
+18,Femme,Eco,14.21,Foyer,38,Bus,76,44,12.53,7.0,0,0
+22,Femme,Sciences experimentales,11.22,Location,6,Bus,98,77,8.87,17.91,0,1
+18,Homme,Lettres,10.9,Location,2,Marche,54,92,11.15,8.76,0,0
+21,Homme,Informatique,14.48,Location,48,Marche,49,97,17.92,13.21,0,1
+19,Femme,Sciences experimentales,10.37,Location,17,Voiture,87,40,17.13,9.12,0,1
+21,Femme,Eco,17.43,Famille,45,Voiture,73,5,12.83,14.72,0,1
+24,Homme,Lettres,12.77,Foyer,5,Marche,88,46,6.24,13.64,0,0
+23,Homme,Sciences experimentales,15.67,Foyer,41,Marche,50,108,9.94,13.18,0,1
+24,Homme,Eco,13.41,Famille,21,Voiture,60,26,6.26,14.32,0,1
+23,Femme,Techniques,16.99,Location,44,Marche,94,52,16.55,16.61,0,1
+23,Femme,Informatique,12.33,Foyer,1,Voiture,61,78,11.63,7.45,0,0
+20,Femme,Sciences experimentales,11.5,Foyer,38,Voiture,62,62,7.49,10.28,0,0
+18,Femme,Sciences experimentales,15.99,Foyer,42,Voiture,72,65,8.63,13.45,0,1
+19,Homme,Lettres,17.04,Location,44,Voiture,54,48,9.62,11.09,0,1
+19,Femme,Techniques,17.46,Location,19,Voiture,94,60,12.47,6.09,0,0
+21,Femme,Eco,17.41,Location,28,Voiture,41,1,11.51,15.08,0,1
+23,Homme,Lettres,15.75,Foyer,8,Bus,63,91,6.54,9.75,0,0
+21,Homme,Eco,15.0,Foyer,35,Bus,81,33,16.75,14.2,0,1
+22,Homme,Sciences experimentales,10.3,Famille,40,Voiture,65,113,11.5,13.71,0,1
+18,Femme,Techniques,14.24,Famille,28,Bus,99,99,11.39,14.96,0,1
+18,Femme,Techniques,11.31,Foyer,45,Marche,60,65,11.27,11.27,0,1
+21,Femme,Sciences experimentales,13.18,Location,20,Bus,43,50,13.17,6.77,0,0
+22,Homme,Techniques,9.43,Foyer,12,Voiture,70,85,12.26,11.7,0,1
+18,Homme,Lettres,15.33,Foyer,32,Bus,91,70,11.76,11.28,0,1
+22,Femme,Techniques,14.58,Famille,11,Bus,46,3,11.72,16.91,1,1
+19,Homme,Techniques,9.59,Famille,17,Bus,50,33,15.63,10.51,0,1
+22,Femme,Sciences experimentales,9.39,Famille,17,Marche,52,7,10.46,13.66,0,1
+20,Homme,Techniques,14.21,Famille,19,Bus,69,17,16.57,6.16,0,1
+20,Femme,Techniques,10.17,Location,21,Marche,57,97,12.7,14.79,0,1
+22,Femme,Sciences experimentales,16.13,Location,23,Voiture,46,26,16.96,13.9,0,1
+22,Homme,Sciences experimentales,10.52,Location,3,Bus,70,11,13.1,15.57,0,1
+21,Femme,Techniques,9.51,Famille,18,Bus,47,75,15.5,16.95,0,1
+22,Femme,Techniques,15.93,Famille,30,Marche,47,93,8.86,8.01,0,0
+18,Homme,Lettres,13.52,Foyer,27,Marche,68,47,15.06,6.24,0,1
+24,Homme,Techniques,11.83,Foyer,15,Bus,72,106,10.44,17.01,0,1
+25,Femme,Sciences experimentales,16.77,Location,10,Bus,58,84,13.86,8.51,0,1
+21,Homme,Informatique,14.56,Location,3,Marche,59,35,7.23,8.88,0,0
+22,Homme,Lettres,11.56,Famille,16,Voiture,86,82,10.74,16.65,0,1
+24,Femme,Eco,17.03,Famille,19,Voiture,81,3,17.04,16.64,0,1
+21,Homme,Techniques,14.61,Foyer,22,Marche,48,71,12.18,10.2,0,1
+20,Homme,Techniques,13.28,Foyer,24,Bus,73,91,17.05,14.23,0,1
+18,Homme,Informatique,13.16,Famille,23,Marche,71,38,13.68,15.61,0,1
+20,Homme,Sciences experimentales,17.83,Location,25,Bus,56,40,13.32,17.83,0,1
+18,Homme,Sciences experimentales,17.68,Location,43,Voiture,58,100,17.12,8.52,0,1
+23,Femme,Eco,9.62,Location,8,Bus,49,120,10.05,15.2,0,1
+22,Femme,Eco,11.97,Location,23,Marche,82,31,17.12,11.74,0,1
+19,Femme,Sciences experimentales,12.0,Foyer,28,Voiture,80,24,7.49,7.9,0,0
+21,Femme,Eco,11.54,Foyer,28,Voiture,54,117,14.92,6.9,0,1
+24,Homme,Lettres,17.04,Location,19,Bus,46,68,6.77,15.36,1,1
+23,Femme,Lettres,9.11,Foyer,13,Marche,47,69,11.7,15.91,0,1
+23,Homme,Techniques,14.89,Location,37,Marche,61,119,17.4,15.8,0,1
+19,Femme,Sciences experimentales,15.55,Foyer,23,Voiture,52,112,15.78,9.66,0,1
+24,Homme,Sciences experimentales,11.01,Foyer,15,Voiture,50,105,6.99,14.32,0,1
+25,Femme,Informatique,15.07,Famille,44,Voiture,70,39,8.13,15.21,0,1
+21,Femme,Informatique,10.72,Famille,37,Voiture,47,85,14.28,8.49,0,1
+20,Homme,Informatique,17.14,Famille,14,Voiture,84,90,10.8,8.81,0,0
+22,Femme,Eco,10.29,Famille,46,Bus,85,89,6.1,16.04,0,1
+25,Homme,Eco,13.75,Foyer,24,Voiture,52,46,13.29,6.91,0,1
+20,Femme,Techniques,13.24,Location,29,Bus,88,82,15.08,6.53,0,1
+22,Homme,Techniques,14.19,Location,1,Marche,66,92,10.61,15.82,0,1
+20,Femme,Eco,13.31,Famille,23,Voiture,64,4,15.99,10.73,0,1
+21,Homme,Techniques,15.67,Famille,21,Voiture,86,30,10.1,6.42,1,0
+25,Femme,Sciences experimentales,13.66,Foyer,22,Marche,47,23,14.62,13.55,1,1
+24,Femme,Eco,13.56,Foyer,41,Bus,61,65,14.8,10.93,1,1
+19,Femme,Informatique,14.97,Foyer,33,Bus,64,99,10.66,12.99,0,1
+19,Femme,Sciences experimentales,11.63,Location,45,Bus,55,87,10.23,7.68,0,0
+21,Homme,Techniques,13.64,Famille,6,Marche,71,24,7.67,14.74,0,1
+21,Femme,Eco,14.3,Location,49,Voiture,100,92,8.39,10.57,0,0
+21,Femme,Eco,11.77,Foyer,41,Voiture,87,16,6.98,9.18,1,0
+18,Femme,Sciences experimentales,14.55,Famille,24,Bus,52,2,10.92,16.5,0,1
+20,Femme,Lettres,12.76,Famille,33,Voiture,66,117,11.86,14.56,0,1
+18,Femme,Eco,13.86,Famille,1,Bus,96,21,6.62,6.15,0,0
+20,Femme,Lettres,14.22,Famille,1,Marche,74,51,16.05,16.12,0,1
+23,Femme,Techniques,17.87,Location,38,Marche,76,66,10.43,13.58,0,1
+22,Homme,Lettres,14.35,Location,14,Bus,84,78,13.64,13.28,0,1
+23,Femme,Informatique,15.13,Foyer,26,Bus,47,57,8.32,9.16,0,0
+23,Femme,Sciences experimentales,17.03,Foyer,29,Marche,45,30,6.77,6.86,0,0
+24,Homme,Lettres,14.44,Location,13,Bus,53,68,9.4,17.83,0,1
+23,Femme,Techniques,15.3,Location,33,Marche,61,60,16.32,16.16,0,1
+18,Homme,Eco,10.82,Location,25,Marche,60,64,10.62,11.06,0,1
+20,Femme,Lettres,9.27,Location,13,Bus,92,78,7.39,16.82,0,1
+18,Femme,Informatique,13.97,Foyer,40,Marche,47,53,9.16,8.23,0,0
+25,Homme,Techniques,15.26,Famille,4,Voiture,79,36,7.67,15.28,0,1
+18,Femme,Eco,9.16,Location,38,Marche,80,15,15.11,12.88,0,1
+19,Femme,Eco,12.85,Location,4,Bus,97,55,7.28,6.56,0,0
+20,Femme,Sciences experimentales,10.02,Famille,23,Bus,87,115,9.94,13.38,0,1
+25,Homme,Eco,16.92,Location,40,Marche,93,17,7.18,17.47,0,1
+25,Homme,Informatique,9.17,Foyer,39,Marche,99,84,6.95,8.28,0,0
+21,Femme,Eco,14.48,Foyer,21,Bus,93,28,6.18,9.06,1,0
+25,Homme,Lettres,10.05,Location,49,Bus,88,66,6.34,9.18,0,0
+21,Homme,Techniques,10.91,Foyer,49,Marche,64,8,10.85,11.23,0,1
+23,Femme,Informatique,14.97,Location,39,Bus,62,5,13.21,6.52,0,0
+18,Femme,Informatique,13.24,Location,18,Marche,74,40,14.12,12.3,0,1
+22,Femme,Eco,14.23,Famille,7,Bus,62,119,17.4,8.33,0,1
+20,Femme,Techniques,11.57,Location,25,Marche,44,117,7.5,9.58,0,0
+20,Homme,Sciences experimentales,14.28,Foyer,44,Voiture,84,66,11.25,10.27,0,1
+24,Homme,Informatique,17.27,Famille,46,Marche,52,59,8.78,7.35,0,0
+19,Homme,Eco,14.38,Famille,28,Voiture,54,47,14.48,6.19,0,1
+18,Femme,Techniques,11.4,Location,16,Marche,86,81,9.93,11.2,0,1
+20,Homme,Lettres,14.58,Famille,3,Bus,84,108,17.32,9.24,0,1
+21,Femme,Informatique,9.2,Famille,42,Bus,51,65,12.27,16.07,0,1
+20,Homme,Sciences experimentales,17.81,Famille,12,Marche,89,14,10.6,6.19,0,0
+22,Femme,Eco,13.99,Famille,37,Marche,80,15,14.42,7.92,0,1
+21,Homme,Techniques,14.54,Location,7,Marche,88,82,6.35,8.78,0,0
+18,Homme,Lettres,13.01,Famille,44,Bus,95,116,11.65,7.13,0,0
+25,Homme,Informatique,15.27,Foyer,18,Marche,78,48,6.15,11.51,0,0
+21,Femme,Informatique,15.93,Famille,35,Voiture,83,39,8.54,16.49,0,1
+19,Homme,Eco,11.83,Foyer,29,Voiture,95,18,11.35,8.95,0,1
+22,Femme,Informatique,9.95,Location,33,Voiture,95,20,16.33,7.39,0,1
